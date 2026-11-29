@@ -1,1 +1,1 @@
-{"name":"onvif_bridge","version":"1.0.0","title":"ONVIF Bridge v2","description":"Локальный мост ONVIF: профили, RTSP и события камер MajorDoMo.","author":"mambursoft","license":"MIT","category":"hardware"}
+{"name":"onvif_bridge","version": "1.0.1","title":"ONVIF Bridge v2","description":"Локальный мост ONVIF: профили, RTSP и события камер MajorDoMo.","author":"mambursoft","license":"MIT","category":"hardware"}
